@@ -21,6 +21,11 @@ strength was misstated as "about 15%" when the fragrance load is
 sticky. Glycol drops to 1.0 g, alcohol rises to 83.5 g to keep the
 100 g total, the exact 15.5% is stated, and the missing tare,
 date-label and warm-water timing steps are added.
+
+Fourth revision: the curing checkpoints invited early tinkering.
+Step 4 now says not to adjust the formula before day 28, since the
+woods are still rounding out, and step 5 explains the 2-day rest
+after decanting lets the spray settle before first wear.
 """
 
 import os
@@ -28,8 +33,8 @@ from pathlib import Path
 
 TEXT = """Santal 33 at the Kitchen Table (beginner, 100 g)
 
-Inspired by Santal 33's public notes; original approximation.
-Tare a glass bottle on a 0.1 g scale; label with today's date.
+From Santal 33's public notes; original approximation.
+Tare a glass bottle on a 0.1 g scale; label with the date.
 
 Perfumer's alcohol 83.5 g
 Sandalwood accord 6.5 g
@@ -46,15 +51,16 @@ Total: 100.0 g, 15.5% strength.
 1. Swirl glycol, ambrox, leather in warm (not hot) water 10 min
 until clear.
 2. Add sandalwood, cedar, papyrus, iris, violet, swirling
-between each; cardamom last, for sparkle on top.
+between each; cardamom last for sparkle.
 3. Add alcohol, cap, shake 30 seconds.
-4. Cure 4 weeks dark, shaking twice weekly. Sniff a strip on
-days 7, 14, 28; it softens each time.
-5. Decant to a spray bottle; rest 2 days before wearing.
+4. Cure 4 weeks dark, shaking twice weekly. Sniff a strip
+days 7, 14, 28; it softens each time. Do not adjust before
+day 28; woods round out late.
+5. Decant; rest 2 days to settle, then wear.
 
-Safety: patch-test one spray inside your elbow, wait 24 hours,
-wear only if no redness or itching. Never put undiluted oils
-on skin; keep from eyes/flames, skip broken skin.
+Safety: patch-test one spray inside your elbow; wait 24 hours,
+wear only if no redness/itching. No undiluted oils on skin;
+keep from eyes/flames, skip broken skin.
 """
 
 
